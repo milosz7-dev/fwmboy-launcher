@@ -7,9 +7,11 @@
 Wizualny klient Minecrafta z własnym launcherem dla Windows.<br>
 Za darmo i bez cheatów: wszystkie efekty widzisz tylko Ty.
 
-**[Pobierz dla Windows](https://github.com/milosz7-dev/fwmboy-launcher/releases/latest/download/FWMB-Client-Setup.exe)** · [Strona](https://fwmb.milosmp.pl) · [Discord](https://discord.gg/bUQwYjJBwn)
+**[Pobierz dla Windows](https://fwmb.milosmp.pl/#pobierz)** · [Strona](https://fwmb.milosmp.pl) · [Discord](https://discord.gg/bUQwYjJBwn)
 
 Minecraft Java Edition **26.4.1** i **26.2**
+
+![Liczba pobrań](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fitslddbzkdhlifqqtwin.supabase.co%2Ffunctions%2Fv1%2Fpobrania%3Fbadge)
 
 ![Finisher ze smokiem](img/finisher.jpg)
 
@@ -23,8 +25,9 @@ Minecraft Java Edition **26.4.1** i **26.2**
 - **Postać i broń.** Skrzydła, rogi, aureola, szklana postać i własne modele broni.
 - **Auta.** 3 auta z własnym lakierem i neonem. Jedziesz tylko u siebie, dla serwera stoisz w miejscu.
 - **HUD.** Dynamiczna wyspa, mikstury, zbroja i edytor układu.
-- **Muzyka.** Odtwarzacz w telefonie i na wyspie.
-- **Launcher.** Mody z Modrinth, zrzuty ekranu i dziennik gry.
+- **Muzyka.** Spotify, Apple Music, YouTube i inne odtwarzacze z komputera: okładka, przewijanie, losowo i powtarzanie.
+- **Launcher.** Mody z Modrinth i ich aktualizacja jednym przyciskiem, kopia światów, zrzuty ekranu i dziennik gry.
+- **Aktualizacje.** Kolejne wersje FWMB instalują się same. Każda jest podpisana, a podpis sprawdza launcher.
 - **Konto Discord.** Ustawienia i mody wczytują się na każdym komputerze. Zmienisz je też [w przeglądarce](https://fwmb.milosmp.pl/ustawienia).
 
 | | |
@@ -35,7 +38,7 @@ Minecraft Java Edition **26.4.1** i **26.2**
 
 ## Instalacja
 
-1. Pobierz [FWMB-Client-Setup.exe](https://github.com/milosz7-dev/fwmboy-launcher/releases/latest/download/FWMB-Client-Setup.exe) i uruchom go.
+1. Pobierz instalator [ze strony FWMB](https://fwmb.milosmp.pl/#pobierz) i uruchom go.
 2. Wybierz wersję gry i kliknij **Zainstaluj**. Instalator doda Fabric i mod FWMB.
 3. Kliknij **Graj**. FWMB doda swój profil do oficjalnego Minecraft Launchera i go otworzy.
 4. Zaloguj się tam kontem Microsoft i uruchom profil **FWMB Client**.
@@ -45,6 +48,12 @@ Minecraft Java Edition **26.4.1** i **26.2**
 > Instalator nie ma płatnego podpisu cyfrowego, więc Windows może pokazać ostrzeżenie SmartScreen. Pobieraj go tylko stąd albo ze strony FWMB.
 
 ## Częste pytania
+
+**Mam wersję 2.0.0. Jak przejść na nowszą?**
+Pobierz instalator jeszcze raz i uruchom go. Ustawienia, mody i światy zostaną. Od wersji 2.1.0 launcher aktualizuje się sam, a w ustawieniach możesz to wyłączyć.
+
+**Gra nie widzi mojej muzyki. Co zrobić?**
+Włącz utwór, a potem w telefonie otwórz **Muzyka** i wybierz odtwarzacz. Spotify i YouTube Music otwarte w karcie przeglądarki mają nazwę tej przeglądarki.
 
 **Czy to cheaty?**
 Nie. Klient zmienia tylko wygląd gry na Twoim ekranie. Zasady serwerów są różne, więc przed wejściem sprawdź, czy serwer pozwala na mody.
