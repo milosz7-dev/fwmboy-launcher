@@ -1,43 +1,73 @@
-### ⛏️ FWMB Launcher v1.0.9 – Free Minecraft Launcher
+<div align="center">
 
-Strona internetowa: [fwmb.milotajne.pl](https://www.google.com/search?q=https://fwmb.milotajne.pl)
+<img src="img/logo.png" alt="FWMB" width="360">
 
-Oficjalny Discord: [discord.gg/bUQwYjJBwn](https://discord.gg/bUQwYjJBwn)
+# FWMB Client
 
-GitHub: [milosz7-dev/fwmboy-launcher](https://www.google.com/search?q=https://github.com/milosz7-dev/fwmboy-launcher)
+Wizualny klient Minecrafta z własnym launcherem dla Windows.<br>
+Za darmo i bez cheatów: wszystkie efekty widzisz tylko Ty.
 
-FWMB Launcher to darmowy, lekki i nowoczesny launcher do Minecrafta, stworzony specjalnie dla naszej ekipy. Oferuje profesjonalny interfejs z zaawansowaną konsolą logów i pełną optymalizacją.
+**[Pobierz dla Windows](https://github.com/milosz7-dev/fwmboy-launcher/releases/latest/download/FWMB-Client-Setup.exe)** · [Strona](https://fwmb.milosmp.pl) · [Discord](https://discord.gg/bUQwYjJBwn)
+
+Minecraft Java Edition **26.4.1** i **26.2**
+
+![Finisher ze smokiem](img/finisher.jpg)
+
+</div>
+
+## Co jest w środku
+
+- **Telefon z menu.** Naciśnij prawy Shift, a postać wyciągnie telefon. Włączysz w nim każdy z 38 modułów.
+- **Niebo.** 7 stylów: galaktyka, zorza, ogień, burza, siatka, zachód i ocean.
+- **Finishery.** 6 animacji po pokonaniu przeciwnika, między innymi smok i czarna dziura.
+- **Postać i broń.** Skrzydła, rogi, aureola, szklana postać i własne modele broni.
+- **Auta.** 3 auta z własnym lakierem i neonem. Jedziesz tylko u siebie, dla serwera stoisz w miejscu.
+- **HUD.** Dynamiczna wyspa, mikstury, zbroja i edytor układu.
+- **Muzyka.** Odtwarzacz w telefonie i na wyspie.
+- **Launcher.** Mody z Modrinth, zrzuty ekranu i dziennik gry.
+- **Konto Discord.** Ustawienia i mody wczytują się na każdym komputerze. Zmienisz je też [w przeglądarce](https://fwmb.milosmp.pl/ustawienia).
+
+| | |
+|---|---|
+| ![Telefon z menu](img/telefon.jpg) | ![Auto](img/auto.jpg) |
+| ![Skrzydła i rogi](img/skrzydla.jpg) | ![Niebo w stylu burzy](img/niebo-3.jpg) |
+| ![Własny model broni](img/katana.jpg) | ![Menu główne](img/menu.jpg) |
+
+## Instalacja
+
+1. Pobierz [FWMB-Client-Setup.exe](https://github.com/milosz7-dev/fwmboy-launcher/releases/latest/download/FWMB-Client-Setup.exe) i uruchom go.
+2. Wybierz wersję gry i kliknij **Zainstaluj**. Instalator doda Fabric i mod FWMB.
+3. Kliknij **Graj**. FWMB doda swój profil do oficjalnego Minecraft Launchera i go otworzy.
+4. Zaloguj się tam kontem Microsoft i uruchom profil **FWMB Client**.
+
+**Wymagania:** Windows 10 lub 11 (64-bit), [Minecraft Launcher](https://www.minecraft.net/download), kupiony Minecraft Java Edition i około 1 GB miejsca.
+
+> Instalator nie ma płatnego podpisu cyfrowego, więc Windows może pokazać ostrzeżenie SmartScreen. Pobieraj go tylko stąd albo ze strony FWMB.
+
+## Częste pytania
+
+**Czy to cheaty?**
+Nie. Klient zmienia tylko wygląd gry na Twoim ekranie. Zasady serwerów są różne, więc przed wejściem sprawdź, czy serwer pozwala na mody.
+
+**Czy inni widzą moje auto i skrzydła?**
+Nie, widzisz je tylko Ty.
+
+**Czy FWMB zna moje hasło?**
+Nie. Kontem Microsoft logujesz się w oficjalnym Minecraft Launcherze, a kontem Discord na stronie Discorda.
+
+**Co zapisuje logowanie Discord?**
+Numer konta Discord, ustawienia launchera, menu i gry oraz listę modów z Modrinth. Światy, zrzuty i adres ostatniego serwera zostają na komputerze. Logowanie jest dobrowolne, a kopię możesz usunąć w launcherze.
+
+## Licencja
+
+Projekt zamknięty, **nie open source**. Możesz go za darmo pobrać i używać, szczegóły są w pliku [LICENSE](LICENSE). Czcionka IBM Plex: SIL OFL 1.1. Ikony Lucide: ISC. Ich licencje są w folderze [licenses](licenses).
+
+Nieoficjalny projekt, niepowiązany z Mojang, Microsoft, Discord ani Solana Foundation. Logo Solana należy do jego właściciela. Instalator nie zawiera plików Minecrafta.
 
 ---
 
-### 🌟 Główne Funkcje
+<div align="center">
 
-* **Inteligentna Auto-Java (Runtime):** Launcher skanuje Twój komputer. Jeśli nie znajdzie poprawnej Javy (17+), automatycznie zadba o odpowiednie środowisko.
-* **Maksymalne FPS i Optymalizacja:** Zaawansowana konfiguracja JVM oraz flagi Garbage Collectora (G1GC) zapewniają najwyższą płynność rozgrywki.
-* **Dynamiczny Pasek Postępu:** Realny podgląd pobierania plików gry, zasobów i bibliotek w czasie rzeczywistym.
-* **Konsola Deweloperska:** Podgląd logów gry na żywo. Widzisz dokładnie, co dzieje się w tle.
-* **Wbudowany Instalator Modów:** Bezproblemowe zarządzanie modyfikacjami `.jar` bezpośrednio z poziomu aplikacji.
+Wspierany przez [milosmp.pl](https://milosmp.pl/)
 
----
-
-### 🚀 Jak zacząć?
-
-1. Wejdź na oficjalną stronę projektu: [fwmb.milotajne.pl](https://www.google.com/search?q=https://fwmb.milotajne.pl).
-2. Pobierz najnowszy instalator `.exe` bezpośrednio ze strony lub [wybierając ten link do pobrania wersji 1.0.9](https://github.com/milosz7-dev/fwmboy-launcher/releases/download/v1.0.9/FWMB.Launcher.Setup.1.1.0.exe).
-3. Uruchom program, wpisz swój nick i kliknij **GRAJ**.
-
----
-
-### 🛠️ Wymagania Techniczne
-
-* **System operacyjny:** Windows 10/11 (64-bit).
-* **Miejsce na dysku:** ok. 600MB (na pliki gry i środowisko).
-
----
-
-### 👨‍💻 Zespół Projektowy i Informacje
-
-* **Główny Twórca:** milosz7-dev (Logika, GUI, Integracja)
-* **Status projektu:** Projekt zamknięty / autorski (nie open source), rozwijany przez twórcę.
-
-*Uwaga: Fwmboy Launcher nie jest oficjalnym produktem Mojang AB ani Microsoft.*
+</div>
