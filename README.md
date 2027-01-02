@@ -19,23 +19,24 @@ Minecraft Java Edition **26.4.1** i **26.2**
 
 ## Co jest w środku
 
-- **Telefon z menu.** Naciśnij prawy Shift, a postać wyciągnie telefon. Włączysz w nim każdy z 51 modułów.
+- **Telefon z menu.** Naciśnij prawy Shift, a postać wyciągnie telefon. Włączysz w nim każdy z 53 modułów.
 - **Modele postaci.** Tung Sahur, kot, kaczka, robot, kosmita i cztery inne postacie zamiast skina. Chodzą, walczą i tańczą.
-- **Emotki.** 12 ruchów i tańców z koła pod klawiszem B.
+- **Emotki.** 15 ruchów i tańców z koła pod klawiszem B. Taniec we dwoje, piątkę i siad zrobisz razem z kolegą.
+- **Nagrody.** Nowe skrzydła, peleryny, kotek i feniks za czas gry i wyzwania. Wszystkie darmowe.
 - **Zwierzaki.** Smok, duszek, robot albo meduza lata za Tobą i siada na ramieniu.
 - **Zestawy.** 8 gotowych wyglądów: jedno kliknięcie zmienia niebo, skrzydła, broń i kolory.
 - **Tryb filmowy.** Klawisz H chowa HUD, a kamera płynie wokół postaci. Jest kadr 9:16 na TikToka.
-- **Niebo.** 9 stylów, między innymi galaktyka, zorza, burza, neon i czarna dziura.
+- **Niebo.** 9 stylów, między innymi galaktyka, zorza, burza, neon i czarna dziura, oraz edytor własnego nieba z kodem dla znajomego.
 - **Finishery.** 10 animacji po pokonaniu przeciwnika, między innymi smok, feniks, meteoryt i tornado.
-- **Postać i broń.** 6 par skrzydeł, 5 peleryn, aury, rogi, aureola, szklana postać i własne modele broni.
+- **Postać i broń.** 9 par skrzydeł, 8 peleryn i peleryna z Twojego obrazka, aury, rogi, aureola, szklana postać i własne modele broni.
 - **Gracze FWMB.** Na tym samym serwerze widzicie nawzajem swoje skrzydła, zwierzaki, tańce i auta. Domyślnie wyłączone.
 - **Kody wyglądu.** Krótki kod przenosi niebo, postać, auto i układ HUD do znajomego. Wyglądy innych znajdziesz [w galerii](https://fwmb.milosmp.pl/galeria).
 - **Statystyki.** Czas gry, skoki, ciosy i podsumowanie po każdej grze. Zostają na Twoim komputerze.
 - **Polski i angielski** w grze, launcherze i na stronie.
 - **Wydajność.** Gra dobiera ustawienia do komputera, a paczka FPS instaluje Sodium, Lithium i trzy inne mody jednym przyciskiem.
-- **Auta.** 5 aut z własnym lakierem i neonem. Dla serwera stoisz w miejscu.
+- **Pojazdy.** 5 aut, motor, deskorolka i latający dywan. Dla serwera stoisz w miejscu.
 - **HUD.** Dynamiczna wyspa, mikstury, zbroja i edytor układu.
-- **Muzyka.** Spotify, Apple Music, YouTube i inne odtwarzacze z komputera: okładka, przewijanie, losowo, powtarzanie i tekst piosenki na wyspie.
+- **Muzyka.** Spotify, Apple Music, YouTube i inne odtwarzacze z komputera: okładka, przewijanie, losowo, powtarzanie i tekst piosenki na wyspie, na niebie albo przed Tobą. Niebo, neon i aura pulsują do rytmu.
 - **Launcher.** Mody z Modrinth i ich aktualizacja jednym przyciskiem, kopia światów, zrzuty ekranu i dziennik gry.
 - **Aktualizacje.** Kolejne wersje FWMB instalują się same. Każda jest podpisana, a podpis sprawdza launcher.
 - **Konto Discord.** Ustawienia i mody wczytują się na każdym komputerze. Zmienisz je też [w przeglądarce](https://fwmb.milosmp.pl/ustawienia).
@@ -78,6 +79,7 @@ Tylko gracze FWMB na tym samym serwerze i tylko wtedy, gdy obie strony włączą
 Dopiero po włączeniu w telefonie:
 - **Gracze FWMB:** skrót numeru gracza i Twój wygląd, do serwera FWMB. Bez nicku i adresu serwera.
 - **Tekst piosenki:** tytuł i wykonawca, do darmowej bazy lrclib.net.
+- **Peleryna z obrazka:** sam obrazek, do serwera FWMB, i tylko po kliknięciu **Pokaż innym**. Inni widzą go po zatwierdzeniu.
 - **Status Discord:** informacja, że grasz w FWMB Client, do Discorda na tym samym komputerze.
 
 Kod wyglądu, wpis w galerii i zgłoszenie błędu wysyłasz sam. Wpis w galerii jest publiczny razem z Twoją nazwą z Discorda i możesz go usunąć. Przed wysłaniem zgłoszenia widzisz całą treść, a nick, ścieżki, adresy serwerów i czat są z niej usunięte.
