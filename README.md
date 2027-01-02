@@ -51,10 +51,12 @@ Minecraft Java Edition **26.4.1** i **26.2**
 
 1. Pobierz instalator [ze strony FWMB](https://fwmb.milosmp.pl/#pobierz) i uruchom go.
 2. Wybierz wersję gry i kliknij **Zainstaluj**. Instalator doda Fabric i mod FWMB.
-3. Kliknij **Graj przez Minecraft Launcher**. FWMB doda tam swój profil i go otworzy, krok po kroku.
+3. Wybierz, przez co grasz (Minecraft Launcher, Prism Launcher, Modrinth App albo CurseForge) i kliknij **Graj**. FWMB przygotuje tam wszystko i otworzy program, krok po kroku.
 4. Zaloguj się tam kontem Microsoft i uruchom profil **FWMB Client**.
 
-**Wymagania:** Windows 10 lub 11 (64-bit), [Minecraft Launcher](https://www.minecraft.net/download), kupiony Minecraft Java Edition i około 1 GB miejsca.
+Wolisz sam modpack? Pobierz `.mrpack` albo zip dla CurseForge [ze strony](https://fwmb.milosmp.pl/#modpack).
+
+**Wymagania:** Windows 10 lub 11 (64-bit), Minecraft Launcher, Prism, Modrinth App albo CurseForge, kupiony Minecraft Java Edition i około 1 GB miejsca.
 
 > Instalator nie ma płatnego podpisu cyfrowego, więc Windows może pokazać ostrzeżenie SmartScreen. Pobieraj go tylko stąd albo ze strony FWMB.
 
@@ -81,7 +83,7 @@ Dopiero po włączeniu w telefonie:
 Kod wyglądu, wpis w galerii i zgłoszenie błędu wysyłasz sam. Wpis w galerii jest publiczny razem z Twoją nazwą z Discorda i możesz go usunąć. Przed wysłaniem zgłoszenia widzisz całą treść, a nick, ścieżki, adresy serwerów i czat są z niej usunięte.
 
 **Czy FWMB zna moje hasło?**
-Nie. Kontem Microsoft logujesz się w oficjalnym Minecraft Launcherze, a kontem Discord na stronie Discorda.
+Nie. Kontem Microsoft logujesz się w programie, przez który grasz, a kontem Discord na stronie Discorda.
 
 **Co zapisuje logowanie Discord?**
 Numer konta Discord, ustawienia launchera, menu i gry oraz listę modów z Modrinth. Światy, zrzuty i adres ostatniego serwera zostają na komputerze. Logowanie jest dobrowolne, a kopię możesz usunąć w launcherze.
