@@ -43,7 +43,7 @@ Minecraft Java Edition **26.4.1** i **26.2**
 
 1. Pobierz instalator [ze strony FWMB](https://fwmb.milosmp.pl/#pobierz) i uruchom go.
 2. Wybierz wersję gry i kliknij **Zainstaluj**. Instalator doda Fabric i mod FWMB.
-3. Kliknij **Graj**. FWMB doda swój profil do oficjalnego Minecraft Launchera i go otworzy.
+3. Kliknij **Graj przez Minecraft Launcher**. FWMB doda tam swój profil i go otworzy, krok po kroku.
 4. Zaloguj się tam kontem Microsoft i uruchom profil **FWMB Client**.
 
 **Wymagania:** Windows 10 lub 11 (64-bit), [Minecraft Launcher](https://www.minecraft.net/download), kupiony Minecraft Java Edition i około 1 GB miejsca.
